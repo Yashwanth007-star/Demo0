@@ -1,3 +1,4 @@
 # Demo0
-This is my first repository.\n
+This is my first repository.
+print('\n')
 Author : Yashwanth MJ
